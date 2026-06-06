@@ -1,5 +1,5 @@
 ---
-name: copy-de-anuncio-com-prova-social
+name: copy-de-anúncio-com-prova-social
 description: Criar copies de anúncio que utilizam prova social (depoimentos, números, cases, autoridade) como elemento central de persuasão para gerar confiança e conversão.
 ---
 
